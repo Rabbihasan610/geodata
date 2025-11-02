@@ -1,0 +1,16 @@
+{
+    "name": "rabbihasan/geo-data",
+    "description": "Laravel package for managing countries, states, and cities with translation support.",
+    "autoload": {
+        "psr-4": {
+            "GeoData\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "GeoData\\GeoDataServiceProvider"
+            ]
+        }
+    }
+}
